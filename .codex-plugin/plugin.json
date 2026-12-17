@@ -1,0 +1,17 @@
+{
+  "name": "postprint-qa",
+  "version": "0.5.0",
+  "description": "Follow paper feeds, read papers, and save them to your library from your editor.",
+  "author": {
+    "name": "PostPrint"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "license": "MIT",
+  "interface": {
+    "displayName": "PostPrint QA",
+    "developerName": "PostPrint",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
